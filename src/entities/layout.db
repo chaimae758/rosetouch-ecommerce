@@ -1,0 +1,47 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "اسم المنتج"
+    },
+    "description": {
+      "type": "string",
+      "description": "وصف المنتج"
+    },
+    "price": {
+      "type": "number",
+      "description": "السعر"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "رابط صورة المنتج"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "rouge a levre",
+        "    fendetun",
+        "أدوات تقديم",
+        "تخزين",
+        "        les cheveux"
+      ],
+      "description": "فئة المنتج"
+    },
+    "stock": {
+      "type": "number",
+      "description": "الكمية المتوفرة"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "منتج مميز"
+    }
+  },
+  "required": [
+    "name",
+    "price",
+    "category"
+  ]
+}

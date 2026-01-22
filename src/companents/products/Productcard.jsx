@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Skeleton } from "@/components/ui/skeleton";
-import ProductCard from "../components/products/ProductCard";
+
 
 // منتجات RoseTouch ثابتة مؤقتاً
 const allProducts = [
@@ -13,7 +13,8 @@ const allProducts = [
   { id: 5, name: "Mascara Volume", price: 150, category: "عيون", image: "/images/mascara.jpg" },
 ];
 
-export default function Products() {
+export default function ProductCard() {
+
   const [products, setProducts] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [selectedCategory, setSelectedCategory] = useState("الكل");
